@@ -1,10 +1,11 @@
 # TSA Software Development 26-27 PCHS
 
-## Id
+This is the PCHS 2026-2027 Software Development Team Organization, home of the repository for PCHS's Software Development submission for the 2026-2027 Florida TSA Conference.
+
+## Team Id
 
 2-1693
 
-This is the PCHS 2026-2027 Software Development Team Organization, home of the repository for PCHS's Software Development submission for the 2026-2027 Florida TSA Conference.
 
 ## Members
 
