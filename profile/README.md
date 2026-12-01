@@ -15,7 +15,7 @@ This is the PCHS 2026-2027 Software Development Team Organization, home of the r
 ## Task List
 - [x] Create Github Organization
 - [x] Create Repo
-- [ ] Decide on the app
+- [x] Decide on the app (`Music Theory`)
 - [x] Decide on the coding language (Coding Language: `Javascript`)
 - [ ] Decide on the Operating System
 - [ ] Start creating the app
