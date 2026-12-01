@@ -17,7 +17,7 @@ This is the PCHS 2026-2027 Software Development Team Organization, home of the r
 - [x] Create Repo
 - [x] Decide on the app (`Music Theory`)
 - [x] Decide on the coding language (Coding Language: `Javascript`)
-- [ ] Decide on the Operating System
+- [x] Decide on the Operating System (Windows but idk if it's 10 or 11)
 - [ ] Start creating the app
 - [ ] Finish app
 - [x] Create Portfolio
