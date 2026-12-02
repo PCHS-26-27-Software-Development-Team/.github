@@ -22,6 +22,10 @@ This is the PCHS 2026-2027 Software Development Team Organization, home of the r
 - [ ] Finish app
 - [x] Create Portfolio
 - [ ] Finish Portfolio
+
+## Notes
+We code mostly in Linux and Windows 11, but Linux at school (where we do most of our work). This may cause issues with the app, as it will be built for Windows.\
+
 <!--
 
 **Here are some ideas to get you started:**
